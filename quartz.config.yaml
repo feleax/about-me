@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: about me
-  pageTitleSuffix: ""
+  pageTitle: feleax
+  pageTitleSuffix: meine kleine kreative ecke
   enableSPA: true
   enablePopovers: true
   analytics:
@@ -16,30 +16,30 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
+      header: JetBrains Mono
+      body: JetBrains Mono
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#b8b8b8"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
+        light: "#eff1f5"
+        lightgray: "#e6e9ef"
+        gray: "#e3e5eb"
+        darkgray: "#dbdee5"
+        dark: "#bcc0cc"
         secondary: "#284b63"
         tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
+        highlight: "#7ec3ba"
+        textHighlight: "#7ec3ba"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#646464"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
+        light: "#c6ced4"
+        lightgray: "#838aa4"
+        gray: "#303446"
+        darkgray: "#2d2f41"
+        dark: "#292c3c"
         secondary: "#7b97aa"
         tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#b3aa0288"
+        highlight: "#7ec3ba"
+        textHighlight: "#7ec3ba"
 plugins:
   - source: github:quartz-community/created-modified-date
     enabled: true
