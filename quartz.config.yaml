@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
   pageTitle: feleax
-  pageTitleSuffix: meine kleine kreative ecke
+  pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
   analytics:
@@ -22,24 +22,24 @@ configuration:
     colors:
       lightMode:
         light: "#eff1f5"
-        lightgray: "#e6e9ef"
-        gray: "#e3e5eb"
-        darkgray: "#dbdee5"
-        dark: "#bcc0cc"
-        secondary: "#284b63"
-        tertiary: "#84a59d"
-        highlight: "#7ec3ba"
+        lightgray: "#838aa4"
+        gray: "#838aa4"
+        darkgray: "#4b4e68"
+        dark: "#4c4f69"
+        secondary: "#80c6be"
+        tertiary: "#8bdbd1"
+        highlight: "#e4e7f9"
         textHighlight: "#7ec3ba"
       darkMode:
-        light: "#c6ced4"
+        light: "#303446"
         lightgray: "#838aa4"
-        gray: "#303446"
-        darkgray: "#2d2f41"
-        dark: "#292c3c"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: "#7ec3ba"
-        textHighlight: "#7ec3ba"
+        gray: "#838aa4"
+        darkgray: "#bdceef"
+        dark: "#c7d8f7"
+        secondary: "#80c6be"
+        tertiary: "#5C8C86"
+        highlight: "#404455"
+        textHighlight: "#80c6be"
 plugins:
   - source: github:quartz-community/created-modified-date
     enabled: true
